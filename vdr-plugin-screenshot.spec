@@ -3,10 +3,10 @@
 Summary:	VDR plugin: Takes screenshots
 Name:		vdr-plugin-%plugin
 Version:	0.0.13
-Release:	5
+Release:	6
 Group:		Video
 License:	GPL
-URL:		https://www.joachim-wilke.de/vdr-screenshot.htm
+URL:		https://github.com/jowi24/vdr-screenshot
 Source:		vdr-%plugin-%{version}.tar.bz2
 BuildRequires:	vdr-devel >= 1.6.0
 Requires:	vdr-abi = %vdr_abi
